@@ -1,1 +1,1 @@
-Titolo:diario
+Titolo:il diario di informatica
